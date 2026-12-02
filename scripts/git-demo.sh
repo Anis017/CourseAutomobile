@@ -1,5 +1,5 @@
 #!/bin/sh
-# Séquence Git de la partie 3 (exercice 1) – à adapter avec l'URL de votre dépôt.
+# Séquence Git de la partie 3 (exercice 1) – à adapter avec l'URL du dépôt.
 set -e
 git init -b main
 git add . && git commit -m "feat: version initiale (parties 1 et 2)"
